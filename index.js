@@ -1598,10 +1598,10 @@ app.get('/manifest.json', (req, res) => {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'public, max-age=600');
   res.json({
-    id: 'com.personal.telegrammusic',
-    name: 'Telegram Music Addon',
-    version: `${pkg.version} • ${trackIndex.length} songs`,
-    description: 'Personal hi-res, lossless, and high-quality music library streamed directly from Telegram',
+    id: 'com.quecawuay.telegramstreaming',
+    name: `Quecawuay Music Addon • ${trackIndex.length} songs`,
+    version: `${pkg.version}`,
+    description: 'Personal hi-res, lossless, and high-quality music library streamed directly from Quecawuay Music in Telegram',
     icon: `${base}/icon.png`,
     canServeLossless: true,
     canServeDolbyAtmos: true,
@@ -1629,6 +1629,7 @@ app.get('/manifest.json', (req, res) => {
         ],
       },
     ],
+    root: `${base}/`,
     endpoints: {
       search: `${base}/search?q={query}`,
       isrc: `${base}/isrc/{isrc}`,
